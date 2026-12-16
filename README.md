@@ -6,11 +6,11 @@
 [![SIM](../../actions/workflows/sim.yaml/badge.svg)](../../actions/workflows/sim.yaml)
 
 # Who
-designer
+Ahmad Ashraf
 
 # Why
 
-<explain why you made this module>
+SKywater 130 nm Tutorial
 
 # How
 
